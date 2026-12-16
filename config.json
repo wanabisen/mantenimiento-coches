@@ -1,7 +1,17 @@
 {
   "repo": "wanabisen/mantenimiento-coches",
   "coches": [
-    { "id": "mazda", "nombre": "Mazda 3", "color": "#257de0", "csv": "" },
-    { "id": "ka", "nombre": "Ford Ka+", "color": "#f47230", "csv": "" }
+    {
+      "id": "mazda",
+      "nombre": "Mazda 3",
+      "color": "#257de0",
+      "csv": "https://docs.google.com/spreadsheets/d/1kqKRlcRAoSjaU_BWJRB1aPRZvGvE-z7KbQX7rSIY4Yo/export?format=csv"
+    },
+    {
+      "id": "ka",
+      "nombre": "Ford Ka+",
+      "color": "#f47230",
+      "csv": "https://docs.google.com/spreadsheets/d/1l6x1GWGMxNB-_IOMk0QnHdP_jyUaRbTejswfDIKSLnU/export?format=csv"
+    }
   ]
 }

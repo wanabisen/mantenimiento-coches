@@ -12,7 +12,9 @@ Web que lee las hojas **GASTO MAZDA 3** y **GASTO KA** de Google Sheets y calcul
 
 ## Puesta en marcha
 
-1. En cada hoja: *Archivo → Compartir → Publicar en la web*. Elige la pestaña, el formato **CSV** y pulsa *Publicar*. Copia la URL en el campo `csv` de `config.json`.
+1. En `config.json`, el campo `csv` de cada coche tiene que apuntar a una URL que devuelva el CSV de la hoja. Sirve cualquiera de estas dos:
+   - `https://docs.google.com/spreadsheets/d/ID/export?format=csv`: la hoja tiene que estar compartida como «Cualquier persona con el enlace». Exporta la primera pestaña. Si no es la primera, añade `&gid=NÚMERO`.
+   - La URL de *Archivo → Compartir → Publicar en la web → CSV* (`.../pub?output=csv`).
 2. En *Settings → Pages* del repo: *Deploy from a branch*, rama `main`, carpeta `/ (root)`.
 3. En *Settings → Actions → General → Workflow permissions*: **Read and write permissions**.
 

@@ -1,0 +1,27 @@
+name: Actualizar datos de los coches
+
+on:
+  schedule:
+    - cron: '17 5 1 * *'   # día 1 de cada mes, 06:17 (hora de Madrid en invierno)
+  workflow_dispatch:        # botón "Run workflow" en GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Descargar hojas de Google Sheets
+        run: node scripts/actualizar.mjs
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Datos actualizados $(date +%Y-%m-%d)"
+          git push

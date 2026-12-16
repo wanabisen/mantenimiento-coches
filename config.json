@@ -1,0 +1,7 @@
+{
+  "repo": "wanabisen/mantenimiento-coches",
+  "coches": [
+    { "id": "mazda", "nombre": "Mazda 3", "color": "#257de0", "csv": "" },
+    { "id": "ka", "nombre": "Ford Ka+", "color": "#f47230", "csv": "" }
+  ]
+}
